@@ -15,4 +15,4 @@
 
 ## 今日学习心得
 
-（这里写上你自己的理解和笔记）
+today i begin to learn some knowledge about git
