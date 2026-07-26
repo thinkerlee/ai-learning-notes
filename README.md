@@ -7,4 +7,4 @@
 ## 目录
 
 - [Day 1 - 什么是人工智能](notes/day01.md)
-- [Day 2 - 机器学习基础]（ notes/day02.md）
+- [Day 2 - 机器学习基础](notes/day02.md)
